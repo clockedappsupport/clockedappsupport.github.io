@@ -1,0 +1,8 @@
+{
+  "updated": "2026-12-31",
+  "source": "Fair Work Commission minimum standards for on-demand delivery (rates include the minimum per engaged hour by vehicle type)",
+  "au": [
+    { "from": "2026-08-17", "r": { "walk": 31.30, "ebike": 31.30, "moto": 31.50, "car": 32.00 } },
+    { "from": "2027-01-01", "r": { "walk": 31.80, "ebike": 31.80, "moto": 32.00, "car": 32.50 } }
+  ]
+}
